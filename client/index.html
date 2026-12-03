@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的全栈 To-Do</title>
+  <!-- 预留 CSS 链接 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>✨ 今日份打勾清单</h1>
+    
+    <!-- 错误提示框：默认隐藏，等 JS 控制它显示 (对应设计图里的兜底) -->
+    <div id="error-msg" class="error hidden"></div>
+
+    <!-- 表单：用于输入和提交数据 -->
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="输入新任务..." required>
+      <button type="submit">发射 🚀</button>
+    </form>
+
+    <!-- 列表容器：等会儿 JS 会把任务渲染成 <li> 塞进这里 -->
+    <ul id="todo-list"></ul>
+  </div>
+  
+  <!-- 预留 JS 脚本 -->
+  <script src="js/app.js"></script>
+</body>
+</html>
